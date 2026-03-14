@@ -1,0 +1,1 @@
+Patched Interest.tsx to require at least three preferred job categories; updated todo list.

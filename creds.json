@@ -1,0 +1,14 @@
+{
+    "admin": {
+        "email":"admin@bioelevatex.ai",
+        "password":"Bio@123#"
+    },
+    "student": {
+        "email":"yeswanthkaranki@gmail.com",
+        "password":"hello1234"
+    },
+    "employer": {
+        "email":"employer@example.com",
+        "password":"test1234"
+    }
+}
